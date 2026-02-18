@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs Flume (trop lourds)
+*.log
+*.tmp
+
+# Données sensibles MySQL
+*.password
+
+# Fichiers Hadoop temporaires
+*.crc
+_SUCCESS
+
+# Fichiers système
+.DS_Store
+*.swp
