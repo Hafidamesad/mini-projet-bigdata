@@ -36,5 +36,20 @@ scripts/  → tous les scripts du pipeline
 sql/      → base de données MySQL
 rapport/  → sections du rapport rédigées par chacun
 
+## Personne 3 – Ingestion Sqoop
+
+### Initialisation MySQL
+sudo mysql < sql/init_mysql.sql
+
+### Run Sqoop
+bash scripts/sqoop_import.sh
+
+### Output HDFS
+/user/hadoopuser/project/db_data/users_import
+
+Format: CSV (fields terminated by ',')
+Condition: salary > 3000
+Mappers: 2
+
 ## Chemin jar Streaming (Personne 4)
 ~/hadoop/share/hadoop/tools/lib/hadoop-streaming-3.3.0.jar
